@@ -568,7 +568,7 @@ class DateTime {
     }
 
     const dt = LuxonDateTime.now()
-      .setZone(timeZone || "Asia/Hong_Kong")
+      .setZone(timeZone)
       .plus({ minutes: min });
 
     return dt.toFormat(format);
