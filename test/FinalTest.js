@@ -69,5 +69,6 @@ import {DateTime,ScyllaDb} from '../utils/index.js';
 
   } catch (err) {
     console.error('Demo error:', err);
+    
   }
 })();
