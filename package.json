@@ -5,13 +5,16 @@
   "type": "module",
   "main": "chimeMeetingProvided.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test:minimal": "node test/MinimalTest.js",
+    "test:final":"node test/FinalTest.js",
     "createTable": "node scripts/createTable.js"
   },
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "@aws-sdk/client-s3": "^3.908.0",
     "dotenv": "^17.2.3",
+    "luxon": "^3.7.2",
     "moment": "^2.30.1"
   }
 }

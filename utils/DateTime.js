@@ -560,6 +560,22 @@ class DateTime {
 
     return "just now";
   }
+
+  static addMinutesToNow(min, format = "yyyy-MM-dd HH:mm:ss", timeZone = null) {
+  try {
+    if (typeof min !== "number" || isNaN(min)) {
+      throw new Error("Invalid minutes value");
+    }
+
+    const dt = LuxonDateTime.now()
+      .setZone(timeZone || "Asia/Hong_Kong")
+      .plus({ minutes: min });
+
+    return dt.toFormat(format);
+  } catch (e) {
+    return false;
+  }
+}
 }
 
 export default DateTime;
